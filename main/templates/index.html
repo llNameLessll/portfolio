@@ -1,0 +1,1974 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" class="dark" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maziar Raofy | Full-Stack Developer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Maziar Raoufi - Full-Stack Developer specializing in Python, Django, and WordPress. Building high-performance web applications with precision and creativity.">
+    <meta name="keywords" content="Full-Stack Developer, Python, Django, WordPress, Web Development, Iran, Tehran">
+    <meta name="author" content="Maziar Raoufi">
+    <meta property="og:title" content="Maziar Raoufi | Full-Stack Developer">
+    <meta property="og:description" content="Full-Stack Developer specializing in Python, Django, and WordPress">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com">
+
+    <!-- External CDNs -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Maziar Raoufi",
+      "jobTitle": "Full-Stack Developer",
+      "url": "https://yourdomain.com",
+      "sameAs": [
+        "https://github.com/yourusername",
+        "https://linkedin.com/in/yourusername"
+      ]
+    }
+    </script>
+
+    <!-- Embedded CSS -->
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000000;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            color: #ffffff;
+            scroll-behavior: smooth;
+            transition: all 0.3s ease;
+        }
+
+        /* RTL Support */
+        [dir="rtl"] body {
+            font-family: 'Vazirmatn', 'Poppins', sans-serif;
+        }
+
+        [dir="rtl"] .text-left {
+            text-align: right;
+        }
+
+        [dir="rtl"] .text-right {
+            text-align: left;
+        }
+
+        [dir="rtl"] .md\\:pl-12 {
+            padding-left: 0;
+            padding-right: 3rem;
+        }
+
+        [dir="rtl"] .ml-2 {
+            margin-left: 0;
+            margin-right: 0.5rem;
+        }
+
+        [dir="rtl"] .mr-2 {
+            margin-right: 0;
+            margin-left: 0.5rem;
+        }
+
+        [dir="rtl"] .mr-4 {
+            margin-right: 0;
+            margin-left: 1rem;
+        }
+
+        [dir="rtl"] .space-x-6 > * + * {
+            margin-left: 0;
+            margin-right: 1.5rem;
+        }
+
+        [dir="rtl"] .space-x-4 > * + * {
+            margin-left: 0;
+            margin-right: 1rem;
+        }
+
+        [dir="rtl"] .flex-row-reverse {
+            flex-direction: row-reverse;
+        }
+
+        /* Loading Screen */
+        #loading-screen {
+            transition: opacity 0.5s ease;
+        }
+
+        /* Keyframes - Keep all your existing animations */
+        @keyframes gradientFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+            70% { box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        @keyframes subtleGlow {
+            0% { opacity: 0.8; text-shadow: 0 0 5px rgba(212, 175, 55, 0.3); }
+            50% { opacity: 1; text-shadow: 0 0 15px rgba(212, 175, 55, 0.7); }
+            100% { opacity: 0.8; text-shadow: 0 0 5px rgba(212, 175, 55, 0.3); }
+        }
+
+        @keyframes floatRotate {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0) rotate(0deg); }
+        }
+
+        @keyframes goldShine {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+
+        @keyframes textGlow {
+            0% { text-shadow: 0 0 10px rgba(212, 175, 55, 0.5); }
+            50% { text-shadow: 0 0 20px rgba(212, 175, 55, 0.9); }
+            100% { text-shadow: 0 0 10px rgba(212, 175, 55, 0.5); }
+        }
+
+        @keyframes borderPulse {
+            0% { border-color: rgba(212, 175, 55, 0.3); }
+            50% { border-color: rgba(212, 175, 55, 0.8); }
+            100% { border-color: rgba(212, 175, 55, 0.3); }
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) rotate(30deg); }
+            100% { transform: translateX(100%) rotate(30deg); }
+        }
+
+        @keyframes fadeIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        @keyframes cardHover {
+            0% { 
+                transform: translateY(0) rotate(0deg); 
+                box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
+            }
+            100% { 
+                transform: translateY(-10px) rotate(2deg); 
+                box-shadow: 0 20px 40px rgba(212, 175, 55, 0.4); 
+            }
+        }
+
+        @keyframes particleFloat {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0) rotate(0deg); }
+        }
+
+        /* Tech Icon Floating Animations */
+        .tech-float-1 {
+            animation: techFloat1 8s ease-in-out infinite;
+        }
+
+        .tech-float-2 {
+            animation: techFloat2 10s ease-in-out infinite;
+        }
+
+        .tech-float-3 {
+            animation: techFloat3 12s ease-in-out infinite;
+        }
+
+        .tech-float-4 {
+            animation: techFloat4 9s ease-in-out infinite;
+        }
+
+        .tech-float-5 {
+            animation: techFloat5 11s ease-in-out infinite;
+        }
+
+        .tech-float-6 {
+            animation: techFloat6 13s ease-in-out infinite;
+        }
+
+        .tech-float-7 {
+            animation: techFloat7 7s ease-in-out infinite;
+        }
+
+        .tech-float-8 {
+            animation: techFloat8 14s ease-in-out infinite;
+        }
+
+        /* Floating Path Animations */
+        @keyframes techFloat1 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            25% { transform: translate(20px, -15px) rotate(5deg) scale(1.1); }
+            50% { transform: translate(10px, 20px) rotate(-5deg) scale(0.9); }
+            75% { transform: translate(-15px, -10px) rotate(3deg) scale(1.05); }
+        }
+
+        @keyframes techFloat2 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            33% { transform: translate(-25px, 15px) rotate(-8deg) scale(1.15); }
+            66% { transform: translate(20px, -20px) rotate(8deg) scale(0.85); }
+        }
+
+        @keyframes techFloat3 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            25% { transform: translate(15px, 20px) rotate(10deg) scale(1.1); }
+            50% { transform: translate(-20px, 10px) rotate(-10deg) scale(0.9); }
+            75% { transform: translate(10px, -15px) rotate(5deg) scale(1.05); }
+        }
+
+        @keyframes techFloat4 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            33% { transform: translate(25px, -15px) rotate(-5deg) scale(1.2); }
+            66% { transform: translate(-15px, 25px) rotate(5deg) scale(0.8); }
+        }
+
+        @keyframes techFloat5 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            25% { transform: translate(-20px, -10px) rotate(8deg) scale(1.15); }
+            50% { transform: translate(15px, 15px) rotate(-8deg) scale(0.85); }
+            75% { transform: translate(-10px, 20px) rotate(4deg) scale(1.1); }
+        }
+
+        @keyframes techFloat6 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            33% { transform: translate(20px, 25px) rotate(-12deg) scale(1.1); }
+            66% { transform: translate(-25px, -20px) rotate(12deg) scale(0.9); }
+        }
+
+        @keyframes techFloat7 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            25% { transform: translate(-15px, 20px) rotate(6deg) scale(1.05); }
+            50% { transform: translate(25px, -15px) rotate(-6deg) scale(0.95); }
+            75% { transform: translate(-20px, -25px) rotate(3deg) scale(1.1); }
+        }
+
+        @keyframes techFloat8 {
+            0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+            33% { transform: translate(30px, -25px) rotate(-7deg) scale(1.2); }
+            66% { transform: translate(-30px, 20px) rotate(7deg) scale(0.8); }
+        }
+
+        /* Apply animations */
+        .gold-gradient-text {
+            background: linear-gradient(90deg, #D4AF37, #F9D423, #D4AF37);
+            background-size: 300% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: goldShine 4s linear infinite;
+        }
+
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .pulse-effect {
+            animation: pulse 2s infinite;
+        }
+
+        .glow-text {
+            animation: textGlow 3s infinite;
+        }
+
+        .animate-fadeIn {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        /* Hero section specific styles */
+        #interactive-hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-subtitle {
+            animation: subtleGlow 3s ease-in-out infinite;
+        }
+
+        /* Luxury card effects */
+        .luxury-card {
+            background: rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .luxury-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(212, 175, 55, 0.5);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.3);
+        }
+
+        .luxury-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                to bottom right,
+                rgba(212, 175, 55, 0) 0%,
+                rgba(212, 175, 55, 0) 30%,
+                rgba(212, 175, 55, 0.1) 45%,
+                rgba(212, 175, 55, 0) 60%,
+                rgba(212, 175, 55, 0) 100%
+            );
+            transform: rotate(30deg);
+            animation: shine 3s infinite;
+        }
+
+        /* Language Switcher */
+        .language-switcher {
+            transition: all 0.3s ease;
+        }
+
+        .language-switcher:hover {
+            transform: scale(1.1);
+        }
+
+        /* Project cards */
+        .project-card {
+            transition: all 0.3s ease;
+            transform: translateY(0);
+        }
+
+        .project-card:hover {
+            animation: cardHover 0.5s forwards;
+        }
+
+        .project-card img {
+            transition: transform 0.8s ease;
+        }
+
+        .project-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Interactive background */
+        .interactive-radial-gradient {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(
+                circle at 50% 50%, 
+                rgba(212, 175, 55, 0.1) 0%, 
+                transparent 70%
+            );
+            pointer-events: none;
+            transition: background 0.3s ease;
+        }
+
+        /* Scroll animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gold hover effects */
+        .gold-hover {
+            transition: all 0.3s ease;
+        }
+
+        .gold-hover:hover {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+            transform: scale(1.02);
+        }
+
+        .particle-float {
+            animation: particleFloat 8s ease-in-out infinite;
+        }
+
+        .bg-noise {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.3'/%3E%3C/svg%3E");
+        }
+
+        .tech-stack-icon {
+            filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.6));
+            transition: all 0.3s ease;
+        }
+
+        .tech-stack-icon:hover {
+            filter: drop-shadow(0 0 12px rgba(239, 68, 68, 0.8));
+            transform: scale(1.2);
+        }
+
+        .gold-border {
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            animation: borderPulse 3s infinite;
+        }
+
+        /* Mobile Menu */
+        #mobile-menu {
+            transition: all 0.3s ease;
+        }
+
+        /* Notification */
+        .notification {
+            transition: all 0.3s ease;
+        }
+
+        /* Filter buttons */
+        .filter-btn.active {
+            background: rgba(212, 175, 55, 0.2);
+            border-color: rgba(212, 175, 55, 0.5);
+        }
+
+        /* Hover effects for tech icons */
+        .tech-float-1:hover,
+        .tech-float-2:hover,
+        .tech-float-3:hover,
+        .tech-float-4:hover,
+        .tech-float-5:hover,
+        .tech-float-6:hover,
+        .tech-float-7:hover,
+        .tech-float-8:hover {
+            animation-play-state: paused;
+            transform: scale(1.3) !important;
+            filter: drop-shadow(0 0 30px currentColor) !important;
+            z-index: 10;
+        }
+
+        /* Orbit dots */
+        .orbit-dot {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: #D4AF37;
+            border-radius: 50%;
+            animation: orbit 4s linear infinite;
+        }
+
+        .orbit-dot-1 { animation-delay: 0s; }
+        .orbit-dot-2 { animation-delay: 1s; }
+        .orbit-dot-3 { animation-delay: 2s; }
+        .orbit-dot-4 { animation-delay: 3s; }
+
+        @keyframes orbit {
+            0% { transform: rotate(0deg) translateX(80px) rotate(0deg); }
+            100% { transform: rotate(360deg) translateX(80px) rotate(-360deg); }
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .tech-float-1,
+            .tech-float-2,
+            .tech-float-3,
+            .tech-float-4,
+            .tech-float-5,
+            .tech-float-6,
+            .tech-float-7,
+            .tech-float-8 {
+                transform: scale(0.7);
+            }
+            
+            .orbit-dot {
+                transform: scale(0.8);
+            }
+        }
+
+        /* Debug overlay */
+        #debug-overlay {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            background: green;
+            color: white;
+            padding: 10px;
+            z-index: 9999;
+            border-radius: 5px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="fixed inset-0 bg-black z-50 flex items-center justify-center">
+        <div class="text-center">
+            <div class="w-16 h-16 border-4 border-yellow-400 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+            <p class="text-yellow-400 animate-pulse" data-translate="loading">Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Language Switcher -->
+    <button id="language-toggle" class="fixed top-4 left-4 z-50 p-3 bg-gray-800 rounded-full luxury-card language-switcher">
+        <span id="language-text" class="text-yellow-400 font-medium">EN</span>
+    </button>
+
+    <!-- Mobile Menu Button -->
+    <div class="fixed top-4 right-4 z-50 md:hidden">
+        <button id="mobile-menu-btn" class="p-3 bg-gray-800 rounded-full luxury-card">
+            <i data-feather="menu" class="w-5 h-5 text-white"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-black z-40 hidden backdrop-blur-lg">
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="#about" class="text-2xl text-white hover:text-yellow-400 transition-colors" data-translate="menu_about">About</a>
+            <a href="#projects" class="text-2xl text-white hover:text-yellow-400 transition-colors" data-translate="menu_projects">Projects</a>
+            <a href="#skills" class="text-2xl text-white hover:text-yellow-400 transition-colors" data-translate="menu_skills">Skills</a>
+            <a href="#blog" class="text-2xl text-white hover:text-yellow-400 transition-colors" data-translate="menu_blog">Blog</a>
+            <a href="#contact" class="text-2xl text-white hover:text-yellow-400 transition-colors" data-translate="menu_contact">Contact</a>
+            <button id="close-menu" class="absolute top-8 right-8 p-3">
+                <i data-feather="x" class="w-8 h-8 text-white"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Enhanced Hero Section with Floating Tech Icons -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden parallax-bg interactive-bg" id="interactive-hero">
+        <div class="absolute inset-0 z-0">
+            <div id="particles-js" class="w-full h-full particle-float interactive-particles"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/80 to-gray-900"></div>
+            <div class="absolute inset-0 interactive-radial-gradient"></div>
+            <div class="absolute inset-0 bg-noise opacity-10 pointer-events-none interactive-noise"></div>
+        </div>
+        
+        <!-- Floating Tech Icons -->
+        <div class="absolute inset-0 overflow-hidden z-5">
+            <!-- HTML Icon -->
+            <div class="absolute tech-float-1" style="top: 20%; left: 10%;">
+                <div class="w-16 h-16 bg-orange-500/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-orange-500/30 luxury-card">
+                    <svg class="w-10 h-10 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- CSS Icon -->
+            <div class="absolute tech-float-2" style="top: 15%; right: 15%;">
+                <div class="w-14 h-14 bg-blue-500/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-blue-500/30 luxury-card">
+                    <svg class="w-8 h-8 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        <path d="M7 12l5 5 5-5"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Python Icon -->
+            <div class="absolute tech-float-3" style="bottom: 25%; left: 15%;">
+                <div class="w-20 h-20 bg-yellow-500/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-yellow-500/30 luxury-card">
+                    <svg class="w-12 h-12 text-yellow-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+                        <path d="M12 6v12M6 12h12"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Django Icon -->
+            <div class="absolute tech-float-4" style="bottom: 20%; right: 10%;">
+                <div class="w-12 h-12 bg-green-500/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-green-500/30 luxury-card">
+                    <svg class="w-7 h-7 text-green-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2l10 6-10 6L2 8l10-6zM12 22l10-6-10-6-10 6 10 6z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- JavaScript Icon -->
+            <div class="absolute tech-float-5" style="top: 30%; left: 20%;">
+                <div class="w-14 h-14 bg-yellow-400/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-yellow-400/30 luxury-card">
+                    <svg class="w-8 h-8 text-yellow-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2l10 6-10 6L2 8l10-6zM12 22l10-6-10-6-10 6 10 6z"/>
+                        <path d="M8 12h8"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- WordPress Icon -->
+            <div class="absolute tech-float-6" style="top: 40%; right: 20%;">
+                <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-blue-600/30 luxury-card">
+                    <svg class="w-10 h-10 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 2a10 10 0 00-10 10 10 10 0 0010 10 10 10 0 0010-10A10 10 0 0012 2z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- F1 Racing Icon -->
+            <div class="absolute tech-float-7" style="bottom: 30%; left: 25%;">
+                <div class="w-12 h-12 bg-red-500/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-red-500/30 luxury-card">
+                    <svg class="w-7 h-7 text-red-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2l3 3 3-3-3 3 3 3-3-3-3 3 3-3-3-3z"/>
+                        <circle cx="12" cy="12" r="10"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Database Icon -->
+            <div class="absolute tech-float-8" style="top: 25%; right: 25%;">
+                <div class="w-14 h-14 bg-purple-500/20 rounded-2xl flex items-center justify-center backdrop-blur-sm border border-purple-500/30 luxury-card">
+                    <svg class="w-8 h-8 text-purple-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-6 z-10 text-center hero-content">
+            <div class="relative">
+                <h1 class="text-5xl md:text-7xl font-bold mb-4 tracking-tight animate__animated animate__fadeInDown">
+                    <span class="gold-gradient-text glow-text">Maziar Raoufi</span>
+                </h1>
+                
+                <!-- Animated orbiting dots around name -->
+                <div class="absolute -inset-4 orbit-container">
+                    <div class="orbit-dot orbit-dot-1"></div>
+                    <div class="orbit-dot orbit-dot-2"></div>
+                    <div class="orbit-dot orbit-dot-3"></div>
+                    <div class="orbit-dot orbit-dot-4"></div>
+                </div>
+            </div>
+            
+            <h2 class="text-xl md:text-2xl mb-8 text-gray-300 hero-subtitle animate__animated animate__fadeIn animate__delay-1s" data-translate="hero_subtitle">
+                Full-Stack Developer & F1 Enthusiast
+            </h2>
+            <div class="flex justify-center space-x-6 animate__animated animate__fadeInUp animate__delay-1s">
+                <a href="#projects" class="px-8 py-4 bg-gradient-to-r from-yellow-600 to-yellow-800 rounded-full font-medium hover:shadow-lg hover:shadow-yellow-500/30 transition-all duration-300 transform hover:scale-105 pulse-effect gold-hover">
+                    <span data-translate="view_work">View My Work</span> <i data-feather="arrow-right" class="ml-2 w-4 h-4 inline"></i>
+                </a>
+                <a href="#contact" class="px-8 py-4 border border-yellow-600/50 rounded-full font-medium hover:bg-yellow-900/10 transition-all duration-300 hover:border-yellow-400/70 gold-hover">
+                    <span data-translate="contact_me">Contact Me</span> <i data-feather="mail" class="ml-2 w-4 h-4 inline"></i>
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-0 right-0 flex justify-center">
+            <a href="#about" class="text-gray-400 hover:text-white animate-bounce">
+                <i data-feather="chevron-down" class="w-8 h-8 tech-stack-icon"></i>
+            </a>
+        </div>
+        
+        <div class="absolute top-10 right-10">
+            <div class="w-20 h-20 rounded-full bg-gradient-to-r from-yellow-600 to-yellow-800 flex items-center justify-center shadow-xl floating luxury-card">
+                <i data-feather="award" class="w-10 h-10 text-white"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Metrics -->
+    <section class="py-16 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="luxury-card p-6">
+                    <div class="text-3xl font-bold gold-gradient-text mb-2" data-count="50">0</div>
+                    <div class="text-gray-300" data-translate="projects_completed">Projects Completed</div>
+                </div>
+                <div class="luxury-card p-6">
+                    <div class="text-3xl font-bold gold-gradient-text mb-2" data-count="35">0</div>
+                    <div class="text-gray-300" data-translate="happy_clients">Happy Clients</div>
+                </div>
+                <div class="luxury-card p-6">
+                    <div class="text-3xl font-bold gold-gradient-text mb-2" data-count="5">0</div>
+                    <div class="text-gray-300" data-translate="years_experience">Years Experience</div>
+                </div>
+                <div class="luxury-card p-6">
+                    <div class="text-3xl font-bold gold-gradient-text mb-2" data-count="99">0</div>
+                    <div class="text-gray-300" data-translate="success_rate">Success Rate %</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-black/80 backdrop-blur-lg gold-border">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center">
+                    <div class="relative">
+                        <div class="w-64 h-64 rounded-full overflow-hidden border-4 border-yellow-600/50 shadow-xl luxury-card">
+                            <!-- Your Profile Image -->
+                            <img src="{% static 'images/profile.jpg' %}" alt="Maziar Raoufi" class="w-full h-full object-cover" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjM0EzQTNBIi8+Cjx0ZXh0IHg9IjEyOCIgeT0iMTQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI0Ij5NIFI8L3RleHQ+Cjwvc3ZnPgo='">
+                        </div>
+                        <div class="absolute -bottom-3 -right-3 bg-gradient-to-r from-yellow-600 to-yellow-800 p-3 rounded-full shadow-lg">
+                            <i data-feather="code" class="w-6 h-6 text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/3 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6 gold-gradient-text" data-translate="about_title">About Me</h2>
+                    <p class="text-lg mb-6 text-gray-300 animate-on-scroll" data-translate="about_description">
+                        I'm a passionate Full-Stack Developer specializing in clean code, performance optimization, and creative design solutions. 
+                        With expertise in Python, Django, and WordPress, I build web applications that are as fast and precise as Formula 1 engineering.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700 luxury-card">
+                            <h3 class="text-xl font-semibold mb-4 flex items-center">
+                                <i data-feather="code" class="mr-2 text-yellow-400"></i> 
+                                <span data-translate="dev_philosophy">Development Philosophy</span>
+                            </h3>
+                            <p class="text-gray-300" data-translate="dev_philosophy_desc">
+                                I believe in writing maintainable, efficient code with thorough documentation. Every project gets the same attention to detail as a championship-winning F1 car.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700 luxury-card">
+                            <h3 class="text-xl font-semibold mb-4 flex items-center">
+                                <i data-feather="zap" class="mr-2 text-yellow-400"></i> 
+                                <span data-translate="performance_focus">Performance Focus</span>
+                            </h3>
+                            <p class="text-gray-300" data-translate="performance_focus_desc">
+                                Optimizing load times and responsiveness is my specialty. I implement caching, CDNs, and modern techniques to ensure buttery smooth performance.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-lg mb-6 text-gray-300" data-translate="about_hobbies">
+                        When I'm not coding, you'll find me mastering Talon in League of Legends, exploring Teyvat with Yae Miko in Genshin Impact, 
+                        or analyzing the latest F1 race strategies. I approach development with the same focus and creativity as these passions.
+                    </p>
+                    
+                    <div class="bg-gray-800/50 p-6 rounded-xl border border-gray-700 luxury-card mt-6">
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <i data-feather="award" class="mr-2 text-yellow-400"></i> 
+                            <span data-translate="career_highlights">Career Highlights</span>
+                        </h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="mr-2 text-yellow-400 mt-1 flex-shrink-0"></i>
+                                <span data-translate="highlight_1">10+ years of professional development experience</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="mr-2 text-yellow-400 mt-1 flex-shrink-0"></i>
+                                <span data-translate="highlight_2">Built scalable applications handling 1M+ monthly users</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="mr-2 text-yellow-400 mt-1 flex-shrink-0"></i>
+                                <span data-translate="highlight_3">Reduced page load times by 70% for major e-commerce clients</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-4 mt-8 animate-on-scroll">
+                        <span class="px-6 py-3 bg-black rounded-full flex items-center luxury-card gold-hover">
+                            <i data-feather="cpu" class="mr-2 w-5 h-5 text-yellow-400 tech-stack-icon"></i> 
+                            <span>Python/Django</span>
+                        </span>
+                        <span class="px-6 py-3 bg-black rounded-full flex items-center luxury-card gold-hover">
+                            <i data-feather="layout" class="mr-2 w-5 h-5 text-yellow-400"></i> 
+                            <span>WordPress</span>
+                        </span>
+                        <span class="px-6 py-3 bg-black rounded-full flex items-center luxury-card gold-hover">
+                            <i data-feather="code" class="mr-2 w-5 h-5 text-yellow-400"></i> 
+                            <span>JavaScript</span>
+                        </span>
+                        <span class="px-6 py-3 bg-black rounded-full flex items-center luxury-card gold-hover">
+                            <i data-feather="zap" class="mr-2 w-5 h-5 text-yellow-400"></i> 
+                            <span data-translate="f1_enthusiast">F1 Enthusiast</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-black/80 backdrop-blur-lg">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center gold-gradient-text" data-translate="projects_title">Featured Projects</h2>
+            
+            <!-- Project Filter -->
+            <div class="flex justify-center space-x-4 mb-8 flex-wrap">
+                <button class="filter-btn px-4 py-2 rounded-full luxury-card active" data-filter="all" data-translate="filter_all">All</button>
+                <button class="filter-btn px-4 py-2 rounded-full luxury-card" data-filter="django">Django</button>
+                <button class="filter-btn px-4 py-2 rounded-full luxury-card" data-filter="wordpress">WordPress</button>
+                <button class="filter-btn px-4 py-2 rounded-full luxury-card" data-filter="saas">SAAS</button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card rounded-xl overflow-hidden border border-gray-700 hover:border-yellow-500/50 transition-all duration-300" data-category="django">
+                    <div class="h-48 overflow-hidden">
+                        <!-- Your Project 1 Image -->
+                        <img src="{% static 'images/projects/project1.jpg' %}" alt="Django E-Commerce Platform" class="w-full h-full object-cover transition-transform duration-500" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjM0EzQTNBIi8+Cjx0ZXh0IHg9IjIwMCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE2Ij5Qcm9qZWN0IEltYWdlPC90ZXh0Pgo8L3N2Zz4K'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2" data-translate="project1_title">Django E-Commerce Platform</h3>
+                        <p class="text-gray-300 mb-4" data-translate="project1_desc">High-performance e-commerce solution with custom CMS and payment integration.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">Django</span>
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">PostgreSQL</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-yellow-400 hover:text-yellow-300">
+                            <span data-translate="view_project">View Project</span> <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card rounded-xl overflow-hidden border border-gray-700 hover:border-yellow-500/50 transition-all duration-300" data-category="wordpress">
+                    <div class="h-48 overflow-hidden">
+                        <!-- Your Project 2 Image -->
+                        <img src="{% static 'images/projects/project2.jpg' %}" alt="WordPress Enterprise Site" class="w-full h-full object-cover transition-transform duration-500" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjM0EzQTNBIi8+Cjx0ZXh0IHg9IjIwMCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE2Ij5Qcm9qZWN0IEltYWdlPC90ZXh0Pgo8L3N2Zz4K'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2" data-translate="project2_title">WordPress Enterprise Site</h3>
+                        <p class="text-gray-300 mb-4" data-translate="project2_desc">Custom WordPress solution with advanced security and performance optimizations.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">WordPress</span>
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">PHP</span>
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">MySQL</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-yellow-400 hover:text-yellow-300">
+                            <span data-translate="view_project">View Project</span> <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card rounded-xl overflow-hidden border border-gray-700 hover:border-yellow-500/50 transition-all duration-300" data-category="saas">
+                    <div class="h-48 overflow-hidden">
+                        <!-- Your Project 3 Image -->
+                        <img src="{% static 'images/projects/project3.jpg' %}" alt="SAAS Application" class="w-full h-full object-cover transition-transform duration-500" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjM0EzQTNBIi8+Cjx0ZXh0IHg9IjIwMCIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE2Ij5Qcm9qZWN0IEltYWdlPC90ZXh0Pgo8L3N2Zz4K'">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2" data-translate="project3_title">SAAS Application</h3>
+                        <p class="text-gray-300 mb-4" data-translate="project3_desc">Subscription-based service with analytics dashboard and user management.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">Python</span>
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">Vue.js</span>
+                            <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">Docker</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-yellow-400 hover:text-yellow-300">
+                            <span data-translate="view_project">View Project</span> <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-yellow-600 to-yellow-800 rounded-full font-medium hover:shadow-lg hover:shadow-yellow-500/30 transition-all duration-300 transform hover:scale-105">
+                    <span data-translate="get_similar_project">Get a Similar Project</span> <i data-feather="mail" class="ml-2 w-4 h-4 inline"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-blue-500" data-translate="skills_title">My Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 animate-on-scroll">
+                <!-- Technical Skills -->
+                <div class="bg-gray-800/50 p-8 rounded-xl border border-gray-700 hover:border-red-500/30 transition-all duration-300">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <i data-feather="code" class="mr-2 text-red-400"></i> 
+                        <span data-translate="technical_skills">Technical Skills</span>
+                    </h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>Python/Django</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-red-600 to-red-400 h-2.5 rounded-full skill-bar" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>JavaScript</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-400 h-2.5 rounded-full skill-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>HTML/CSS</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-red-600 to-blue-600 h-2.5 rounded-full skill-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span>WordPress</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-400 h-2.5 rounded-full skill-bar" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Soft Skills -->
+                <div class="bg-gray-800/50 p-8 rounded-xl border border-gray-700 hover:border-blue-500/30 transition-all duration-300">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center">
+                        <i data-feather="users" class="mr-2 text-blue-400"></i> 
+                        <span data-translate="soft_skills">Soft Skills</span>
+                    </h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span data-translate="problem_solving">Problem Solving</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-400 h-2.5 rounded-full skill-bar" data-width="92%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span data-translate="communication">Communication</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-400 h-2.5 rounded-full skill-bar" data-width="88%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span data-translate="team_leadership">Team Leadership</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-400 h-2.5 rounded-full skill-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span data-translate="project_management">Project Management</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-gradient-to-r from-blue-600 to-blue-400 h-2.5 rounded-full skill-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 bg-black/80 backdrop-blur-lg">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center gold-gradient-text" data-translate="blog_title">Latest Articles</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <div class="luxury-card rounded-xl p-6 hover:border-yellow-500/50 transition-all duration-300">
+                    <h3 class="text-xl font-semibold mb-3" data-translate="blog1_title">Django Performance Tips</h3>
+                    <p class="text-gray-300 mb-4" data-translate="blog1_desc">Learn how to optimize your Django applications for maximum performance and scalability.</p>
+                    <a href="#" class="text-yellow-400 hover:text-yellow-300 inline-flex items-center">
+                        <span data-translate="read_more">Read More</span> <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="luxury-card rounded-xl p-6 hover:border-yellow-500/50 transition-all duration-300">
+                    <h3 class="text-xl font-semibold mb-3" data-translate="blog2_title">WordPress Security Best Practices</h3>
+                    <p class="text-gray-300 mb-4" data-translate="blog2_desc">Essential security measures to protect your WordPress site from vulnerabilities.</p>
+                    <a href="#" class="text-yellow-400 hover:text-yellow-300 inline-flex items-center">
+                        <span data-translate="read_more">Read More</span> <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="luxury-card rounded-xl p-6 hover:border-yellow-500/50 transition-all duration-300">
+                    <h3 class="text-xl font-semibold mb-3" data-translate="blog3_title">F1 Strategies in Web Development</h3>
+                    <p class="text-gray-300 mb-4" data-translate="blog3_desc">How racing strategies can inspire better project planning and execution.</p>
+                    <a href="#" class="text-yellow-400 hover:text-yellow-300 inline-flex items-center">
+                        <span data-translate="read_more">Read More</span> <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-black/80 backdrop-blur-lg">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center gold-gradient-text" data-translate="testimonials_title">Client Testimonials</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-800/50 p-8 rounded-xl border border-gray-700 hover:border-yellow-500/30 transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <!-- Client 1 Image -->
+                            <img src="{% static 'images/clients/client1.jpg' %}" alt="John Smith" class="w-full h-full object-cover" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjQiIGZpbGw9IiMzQTNBM0EiLz4KPHN2ZyB4PSIxMiIgeT0iMTIiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+Cjx0ZXh0IHg9IjEyIiB5PSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEwIj5KUzwvdGV4dD4KPC9zdmc+Cjwvc3ZnPgo='">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">John Smith</h4>
+                            <p class="text-sm text-gray-400" data-translate="ceo_techcorp">CEO, TechCorp</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic" data-translate="testimonial1">"Maziar delivered our e-commerce platform ahead of schedule with exceptional quality. His attention to detail is unmatched."</p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-800/50 p-8 rounded-xl border border-gray-700 hover:border-yellow-500/30 transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <!-- Client 2 Image -->
+                            <img src="{% static 'images/clients/client2.jpg' %}" alt="Sarah Johnson" class="w-full h-full object-cover" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjQiIGZpbGw9IiMzQTNBM0EiLz4KPHN2ZyB4PSIxMiIgeT0iMTIiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+Cjx0ZXh0IHg9IjEyIiB5PSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEwIj5TSjwvdGV4dD4KPC9zdmc+Cjwvc3ZnPgo='">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Sarah Johnson</h4>
+                            <p class="text-sm text-gray-400" data-translate="marketing_director">Marketing Director</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic" data-translate="testimonial2">"The WordPress site Maziar built for us increased our conversion rate by 40%. His technical expertise is outstanding."</p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-800/50 p-8 rounded-xl border border-gray-700 hover:border-yellow-500/30 transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <!-- Client 3 Image -->
+                            <img src="{% static 'images/clients/client3.jpg' %}" alt="Michael Chen" class="w-full h-full object-cover" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMjQiIGZpbGw9IiMzQTNBM0EiLz4KPHN2ZyB4PSIxMiIgeT0iMTIiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+Cjx0ZXh0IHg9IjEyIiB5PSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEwIj5NQzwvdGV4dD4KPC9zdmc+Cjwvc3ZnPgo='">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Michael Chen</h4>
+                            <p class="text-sm text-gray-400" data-translate="cto_startup">CTO, Startup</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic" data-translate="testimonial3">"Maziar's Django skills helped us scale our platform to handle 10x traffic without performance issues. Highly recommended!"</p>
+                    <div class="flex mt-4 text-yellow-400">
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                        <i data-feather="star" class="w-4 h-4"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center gold-gradient-text" data-translate="contact_title">Get In Touch</h2>
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <form id="contact-form" class="space-y-6" method="POST">
+                        {% csrf_token %}
+                        <div>
+                            <label for="name" class="block mb-2 text-sm font-medium text-gray-300" data-translate="form_name">Your Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-yellow-500 focus:border-yellow-500" placeholder="John Doe" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 text-sm font-medium text-gray-300" data-translate="form_email">Your Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-yellow-500 focus:border-yellow-500" placeholder="john@example.com" required>
+                        </div>
+                        <div>
+                            <label for="subject" class="block mb-2 text-sm font-medium text-gray-300" data-translate="form_subject">Subject</label>
+                            <input type="text" id="subject" name="subject" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-yellow-500 focus:border-yellow-500" placeholder="Project Inquiry" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2 text-sm font-medium text-gray-300" data-translate="form_message">Your Message</label>
+                            <textarea id="message" name="message" rows="6" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-yellow-500 focus:border-yellow-500" data-translate="form_message_placeholder" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-6 py-4 bg-gradient-to-r from-yellow-600 to-yellow-800 rounded-lg font-medium hover:shadow-lg hover:shadow-yellow-500/30 transition-all duration-300 transform hover:scale-[1.02]">
+                            <span data-translate="send_message">Send Message</span> <i data-feather="send" class="ml-2 w-4 h-4 inline"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-gray-800/50 p-8 rounded-xl border border-gray-700 h-full">
+                        <h3 class="text-xl font-semibold mb-6" data-translate="contact_info">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 p-3 bg-yellow-600/10 rounded-lg mr-4">
+                                    <i data-feather="mail" class="w-5 h-5 text-yellow-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-300" data-translate="email">Email</h4>
+                                    <a href="mailto:llmaziarraofyll@gmail.com" class="text-yellow-400 hover:text-yellow-300">llmaziarraofyll@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 p-3 bg-yellow-600/10 rounded-lg mr-4">
+                                    <i data-feather="phone" class="w-5 h-5 text-yellow-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-300" data-translate="phone">Phone</h4>
+                                    <a href="tel:+9906948508" class="text-yellow-400 hover:text-yellow-300">+9906948508</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 p-3 bg-yellow-600/10 rounded-lg mr-4">
+                                    <i data-feather="map-pin" class="w-5 h-5 text-yellow-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-300" data-translate="location">Location</h4>
+                                    <p class="text-gray-400">Iran, Tehran</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="font-medium text-gray-300 mb-4" data-translate="connect_with_me">Connect With Me</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="p-3 bg-gray-800 rounded-full hover:bg-yellow-600/10 transition-all duration-300">
+                                    <i data-feather="github" class="w-5 h-5 text-gray-300 hover:text-yellow-400"></i>
+                                </a>
+                                <a href="#" class="p-3 bg-gray-800 rounded-full hover:bg-yellow-600/10 transition-all duration-300">
+                                    <i data-feather="linkedin" class="w-5 h-5 text-gray-300 hover:text-yellow-400"></i>
+                                </a>
+                                <a href="#" class="p-3 bg-gray-800 rounded-full hover:bg-yellow-600/10 transition-all duration-300">
+                                    <i data-feather="twitter" class="w-5 h-5 text-gray-300 hover:text-yellow-400"></i>
+                                </a>
+                                <a href="#" class="p-3 bg-gray-800 rounded-full hover:bg-yellow-600/10 transition-all duration-300">
+                                    <i data-feather="instagram" class="w-5 h-5 text-gray-300 hover:text-yellow-400"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Embedded JavaScript -->
+    <script>
+        // Translation dictionary
+        const translations = {
+            en: {
+                // Loading
+                loading: "Loading Portfolio...",
+                
+                // Hero Section
+                hero_subtitle: "Full-Stack Developer & F1 Enthusiast",
+                view_work: "View My Work",
+                contact_me: "Contact Me",
+                
+                // Social Proof
+                projects_completed: "Projects Completed",
+                happy_clients: "Happy Clients", 
+                years_experience: "Years Experience",
+                success_rate: "Success Rate %",
+                
+                // About Section
+                about_title: "About Me",
+                about_description: "I'm a passionate Full-Stack Developer specializing in clean code, performance optimization, and creative design solutions. With expertise in Python, Django, and WordPress, I build web applications that are as fast and precise as Formula 1 engineering.",
+                dev_philosophy: "Development Philosophy",
+                dev_philosophy_desc: "I believe in writing maintainable, efficient code with thorough documentation. Every project gets the same attention to detail as a championship-winning F1 car.",
+                performance_focus: "Performance Focus",
+                performance_focus_desc: "Optimizing load times and responsiveness is my specialty. I implement caching, CDNs, and modern techniques to ensure buttery smooth performance.",
+                about_hobbies: "When I'm not coding, you'll find me mastering Talon in League of Legends, exploring Teyvat with Yae Miko in Genshin Impact, or analyzing the latest F1 race strategies. I approach development with the same focus and creativity as these passions.",
+                career_highlights: "Career Highlights",
+                highlight_1: "10+ years of professional development experience",
+                highlight_2: "Built scalable applications handling 1M+ monthly users", 
+                highlight_3: "Reduced page load times by 70% for major e-commerce clients",
+                f1_enthusiast: "F1 Enthusiast",
+                
+                // Projects Section
+                projects_title: "Featured Projects",
+                filter_all: "All",
+                project1_title: "Django E-Commerce Platform",
+                project1_desc: "High-performance e-commerce solution with custom CMS and payment integration.",
+                project2_title: "WordPress Enterprise Site", 
+                project2_desc: "Custom WordPress solution with advanced security and performance optimizations.",
+                project3_title: "SAAS Application",
+                project3_desc: "Subscription-based service with analytics dashboard and user management.",
+                view_project: "View Project",
+                get_similar_project: "Get a Similar Project",
+                
+                // Skills Section
+                skills_title: "My Skills",
+                technical_skills: "Technical Skills",
+                soft_skills: "Soft Skills",
+                problem_solving: "Problem Solving",
+                communication: "Communication",
+                team_leadership: "Team Leadership", 
+                project_management: "Project Management",
+                
+                // Blog Section
+                blog_title: "Latest Articles",
+                blog1_title: "Django Performance Tips",
+                blog1_desc: "Learn how to optimize your Django applications for maximum performance and scalability.",
+                blog2_title: "WordPress Security Best Practices",
+                blog2_desc: "Essential security measures to protect your WordPress site from vulnerabilities.",
+                blog3_title: "F1 Strategies in Web Development", 
+                blog3_desc: "How racing strategies can inspire better project planning and execution.",
+                read_more: "Read More",
+                
+                // Testimonials Section
+                testimonials_title: "Client Testimonials",
+                ceo_techcorp: "CEO, TechCorp",
+                marketing_director: "Marketing Director",
+                cto_startup: "CTO, Startup",
+                testimonial1: "\"Maziar delivered our e-commerce platform ahead of schedule with exceptional quality. His attention to detail is unmatched.\"",
+                testimonial2: "\"The WordPress site Maziar built for us increased our conversion rate by 40%. His technical expertise is outstanding.\"", 
+                testimonial3: "\"Maziar's Django skills helped us scale our platform to handle 10x traffic without performance issues. Highly recommended!\"",
+                
+                // Contact Section
+                contact_title: "Get In Touch",
+                form_name: "Your Name",
+                form_email: "Your Email", 
+                form_subject: "Subject",
+                form_message: "Your Message",
+                form_message_placeholder: "Tell me about your project...",
+                send_message: "Send Message",
+                contact_info: "Contact Information",
+                email: "Email",
+                phone: "Phone",
+                location: "Location",
+                connect_with_me: "Connect With Me",
+                
+                // Navigation
+                menu_about: "About",
+                menu_projects: "Projects",
+                menu_skills: "Skills", 
+                menu_blog: "Blog",
+                menu_contact: "Contact"
+            },
+            fa: {
+                // Loading
+                loading: "در حال بارگذاری نمونه کار...",
+                
+                // Hero Section
+                hero_subtitle: "توسعه دهنده فول استک و علاقه مند به فرمول یک",
+                view_work: "مشاهده کارهای من",
+                contact_me: "تماس با من",
+                
+                // Social Proof
+                projects_completed: "پروژه تکمیل شده",
+                happy_clients: "مشتری راضی",
+                years_experience: "سال تجربه", 
+                success_rate: "درصد موفقیت",
+                
+                // About Section
+                about_title: "درباره من",
+                about_description: "من یک توسعه دهنده فول استک پرشور هستم که در کدنویسی تمیز، بهینه سازی عملکرد و راه حل های طراحی خلاقانه تخصص دارم. با تخصص در پایتون، جنگو و وردپرس، برنامه های کاربردی تحت وبی می سازم که به اندازه مهندسی فرمول یک سریع و دقیق هستند.",
+                dev_philosophy: "فلسفه توسعه",
+                dev_philosophy_desc: "من به نوشتن کد قابل نگهداری و کارآمد با مستندات کامل اعتقاد دارم. هر پروژه به همان اندازه یک ماشین فرمول یک قهرمانی توجه به جزئیات دریافت می کند.",
+                performance_focus: "تمرکز بر عملکرد",
+                performance_focus_desc: "بهینه سازی زمان بارگذاری و پاسخگویی تخصص من است. من کش، شبکه های تحویل محتوا و تکنیک های مدرن را پیاده سازی می کنم تا عملکردی فوق العاده روان تضمین شود.",
+                about_hobbies: "وقتی در حال کدنویسی نیستم، من را در حال تسلط بر تالون در لیگ افسانه ها، کاوش در تیوات با یائه میکو در گنشین ایمپکت، یا تجزیه و تحلیل آخرین استراتژی های مسابقه فرمول یک خواهید یافت. من توسعه را با همان تمرکز و خلاقیتی که این علایق دارند دنبال می کنم.",
+                career_highlights: "دستاوردهای شغلی",
+                highlight_1: "بیش از ۱۰ سال تجربه توسعه حرفه ای",
+                highlight_2: "ساخت برنامه های مقیاس پذیر که ماهانه ۱+ میلیون کاربر را مدیریت می کنند",
+                highlight_3: "کاهش ۷۰ درصدی زمان بارگذاری صفحات برای مشتریان بزرگ تجارت الکترونیک",
+                f1_enthusiast: "علاقه مند به فرمول یک",
+                
+                // Projects Section
+                projects_title: "پروژه های برجسته",
+                filter_all: "همه",
+                project1_title: "پلتفرم تجارت الکترونیک جنگو",
+                project1_desc: "راه حل تجارت الکترونیک با عملکرد بالا با سیستم مدیریت محتوای سفارشی و یکپارچه سازی پرداخت.",
+                project2_title: "سایت سازمانی وردپرس",
+                project2_desc: "راه حل وردپرس سفارشی با بهینه سازی های پیشرفته امنیتی و عملکردی.",
+                project3_title: "اپلیکیشن ساس",
+                project3_desc: "سرویس مبتنی بر اشتراک با داشبورد تحلیلی و مدیریت کاربر.",
+                view_project: "مشاهده پروژه",
+                get_similar_project: "دریافت پروژه مشابه",
+                
+                // Skills Section
+                skills_title: "مهارت های من",
+                technical_skills: "مهارت های فنی",
+                soft_skills: "مهارت های نرم",
+                problem_solving: "حل مسئله",
+                communication: "مهارت ارتباطی",
+                team_leadership: "رهبری تیم",
+                project_management: "مدیریت پروژه",
+                
+                // Blog Section
+                blog_title: "آخرین مقالات",
+                blog1_title: "نکات عملکردی جنگو",
+                blog1_desc: "یاد بگیرید چگونه برنامه های جنگو خود را برای حداکثر عملکرد و مقیاس پذیری بهینه کنید.",
+                blog2_title: "بهترین روش های امنیتی وردپرس",
+                blog2_desc: "اقدامات امنیتی ضروری برای محافظت از سایت وردپرس شما در برابر آسیب پذیری ها.",
+                blog3_title: "استراتژی های فرمول یک در توسعه وب",
+                blog3_desc: "چگونه استراتژی های مسابقه می توانند الهام بخش برنامه ریزی و اجرای بهتر پروژه باشند.",
+                read_more: "ادامه مطلب",
+                
+                // Testimonials Section
+                testimonials_title: "نظرات مشتریان",
+                ceo_techcorp: "مدیر عامل, تک کورپ",
+                marketing_director: "مدیر بازاریابی",
+                cto_startup: "مدیر فناوری, استارتاپ",
+                testimonial1: "\"مازیار پلتفرم تجارت الکترونیک ما را زودتر از برنامه با کیفیت استثنایی تحویل داد. توجه او به جزئیات بی نظیر است.\"",
+                testimonial2: "\"سایت وردپرسی که مازیار برای ما ساخت، نرخ تبدیل ما را ۴۰ درصد افزایش داد. تخصص فنی او فوق العاده است.\"",
+                testimonial3: "\"مهارت های جنگوی مازیار به ما کمک کرد تا پلتفرم خود را برای مدیریت ۱۰ برابری ترافیک بدون مشکل عملکردی مقیاس کنیم. بسیار توصیه می شود!\"",
+                
+                // Contact Section
+                contact_title: "در تماس باشید",
+                form_name: "نام شما",
+                form_email: "ایمیل شما",
+                form_subject: "موضوع",
+                form_message: "پیام شما",
+                form_message_placeholder: "در مورد پروژه خود به من بگویید...",
+                send_message: "ارسال پیام",
+                contact_info: "اطلاعات تماس",
+                email: "ایمیل",
+                phone: "تلفن",
+                location: "موقعیت",
+                connect_with_me: "با من در ارتباط باشید",
+                
+                // Navigation
+                menu_about: "درباره",
+                menu_projects: "پروژه ها",
+                menu_skills: "مهارت ها",
+                menu_blog: "بلاگ",
+                menu_contact: "تماس"
+            }
+        };
+
+        // Current language
+        let currentLanguage = 'en';
+
+        // Wait for everything to load
+        window.addEventListener('load', function() {
+            console.log('🚀 Portfolio loaded - initializing animations');
+            initializePortfolio();
+        });
+
+        function initializePortfolio() {
+            // Update debug overlay
+            const debugOverlay = document.getElementById('debug-overlay');
+            if (debugOverlay) {
+                debugOverlay.textContent = '✅ JS Loaded - Initializing...';
+                debugOverlay.style.background = 'blue';
+            }
+
+            // Initialize all components
+            initializeFeatherIcons();
+            initializeSmoothScrolling();
+            initializeParticles();
+            initializeTypewriter();
+            initializeScrollAnimations();
+            initializeHoverEffects();
+            initializeMouseInteractions();
+            initializeLanguageSwitcher();
+            initializeMobileMenu();
+            initializeContactForm();
+            initializeProjectFilter();
+            animateCounters();
+            initializeSkillBars();
+            initializeTechIcons();
+            hideLoadingScreen();
+            initializeErrorHandling();
+            showLuxuryConsoleMessage();
+
+            // Hide debug overlay after 3 seconds
+            setTimeout(() => {
+                if (debugOverlay) {
+                    debugOverlay.style.display = 'none';
+                }
+            }, 3000);
+        }
+
+        function initializeFeatherIcons() {
+            if (typeof feather !== 'undefined') {
+                feather.replace();
+                console.log('✅ Feather icons initialized');
+            } else {
+                console.log('⚠️ Feather icons not found');
+            }
+        }
+
+        function initializeLanguageSwitcher() {
+            const languageToggle = document.getElementById('language-toggle');
+            const languageText = document.getElementById('language-text');
+            
+            // Check for saved language or default to English
+            const savedLanguage = localStorage.getItem('portfolioLanguage') || 'en';
+            currentLanguage = savedLanguage;
+            
+            // Set initial language
+            setLanguage(currentLanguage);
+            
+            languageToggle.addEventListener('click', () => {
+                // Toggle between English and Persian
+                currentLanguage = currentLanguage === 'en' ? 'fa' : 'en';
+                setLanguage(currentLanguage);
+                
+                // Save to localStorage
+                localStorage.setItem('portfolioLanguage', currentLanguage);
+            });
+            
+            console.log('✅ Language switcher initialized');
+        }
+
+        function setLanguage(lang) {
+            // Update HTML direction and lang attribute
+            document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+            document.documentElement.lang = lang;
+            
+            // Update all elements with data-translate attribute
+            document.querySelectorAll('[data-translate]').forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[lang] && translations[lang][key]) {
+                    if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                        element.placeholder = translations[lang][key];
+                    } else {
+                        element.textContent = translations[lang][key];
+                    }
+                }
+            });
+            
+            // Update language toggle button text
+            document.getElementById('language-text').textContent = lang === 'en' ? 'FA' : 'EN';
+            
+            // Update typewriter texts if needed
+            updateTypewriterTexts(lang);
+            
+            // Reinitialize feather icons (they might need to be repositioned for RTL)
+            if (typeof feather !== 'undefined') {
+                feather.replace();
+            }
+            
+            console.log(`✅ Language set to: ${lang}`);
+        }
+
+        function updateTypewriterTexts(lang) {
+            // Update typewriter texts based on language
+            const heroSubtitle = document.querySelector('.hero-subtitle');
+            if (!heroSubtitle) return;
+            
+            const texts = {
+                en: [
+                    'Full-Stack Developer',
+                    'Django & WordPress Specialist', 
+                    'Performance Optimization Expert',
+                    'Creative Problem Solver'
+                ],
+                fa: [
+                    'توسعه دهنده فول استک',
+                    'متخصص جنگو و وردپرس',
+                    'کارشناس بهینه سازی عملکرد',
+                    'حل کننده خلاق مسئله'
+                ]
+            };
+            
+            // Reset typewriter
+            clearTimeout(window.typewriterTimeout);
+            heroSubtitle.textContent = texts[lang][0];
+        }
+
+        function initializeSmoothScrolling() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            console.log('✅ Smooth scrolling initialized');
+        }
+
+        function initializeParticles() {
+            if (typeof particlesJS !== 'undefined' && document.getElementById('particles-js')) {
+                particlesJS('particles-js', {
+                    particles: {
+                        number: { value: 60, density: { enable: true, value_area: 800 } },
+                        color: { value: "#D4AF37" },
+                        shape: { type: "circle" },
+                        opacity: { value: 0.5, random: true },
+                        size: { value: 3, random: true },
+                        line_linked: { 
+                            enable: true, 
+                            distance: 150, 
+                            color: "#D4AF37", 
+                            opacity: 0.4, 
+                            width: 1 
+                        },
+                        move: { 
+                            enable: true, 
+                            speed: 2, 
+                            direction: "none", 
+                            random: true, 
+                            straight: false, 
+                            out_mode: "out" 
+                        }
+                    },
+                    interactivity: {
+                        detect_on: "canvas",
+                        events: {
+                            onhover: { enable: true, mode: "grab" },
+                            onclick: { enable: true, mode: "push" }
+                        }
+                    }
+                });
+                console.log('✅ Particles.js initialized');
+            } else {
+                console.log('⚠️ Particles.js not available');
+            }
+        }
+
+        function initializeTypewriter() {
+            const heroSubtitle = document.querySelector('.hero-subtitle');
+            if (!heroSubtitle) return;
+            
+            const texts = {
+                en: [
+                    'Full-Stack Developer',
+                    'Django & WordPress Specialist', 
+                    'Performance Optimization Expert',
+                    'Creative Problem Solver'
+                ],
+                fa: [
+                    'توسعه دهنده فول استک',
+                    'متخصص جنگو و وردپرس',
+                    'کارشناس بهینه سازی عملکرد',
+                    'حل کننده خلاق مسئله'
+                ]
+            };
+            
+            let textIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+            let typingSpeed = 100;
+            
+            function type() {
+                const currentTexts = texts[currentLanguage] || texts.en;
+                const currentText = currentTexts[textIndex];
+                
+                if (isDeleting) {
+                    // Deleting text
+                    heroSubtitle.textContent = currentText.substring(0, charIndex - 1);
+                    charIndex--;
+                    typingSpeed = 50;
+                } else {
+                    // Typing text
+                    heroSubtitle.textContent = currentText.substring(0, charIndex + 1);
+                    charIndex++;
+                    typingSpeed = 100;
+                }
+                
+                // Check if current text is complete
+                if (!isDeleting && charIndex === currentText.length) {
+                    // Pause at end of text
+                    typingSpeed = 2000;
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    // Move to next text
+                    isDeleting = false;
+                    textIndex = (textIndex + 1) % currentTexts.length;
+                    typingSpeed = 500;
+                }
+                
+                window.typewriterTimeout = setTimeout(type, typingSpeed);
+            }
+            
+            // Start typing after a short delay
+            window.typewriterTimeout = setTimeout(type, 1000);
+            console.log('✅ Typewriter effect initialized');
+        }
+
+        function initializeScrollAnimations() {
+            const animateOnScroll = () => {
+                document.querySelectorAll('.animate-on-scroll').forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('animated');
+                    }
+                });
+            };
+            
+            window.addEventListener('scroll', animateOnScroll);
+            animateOnScroll();
+            console.log('✅ Scroll animations initialized');
+        }
+
+        function initializeHoverEffects() {
+            document.querySelectorAll('.luxury-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.02)';
+                    this.style.boxShadow = '0 20px 40px rgba(212, 175, 55, 0.3)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = '';
+                    this.style.boxShadow = '';
+                });
+            });
+            
+            document.querySelectorAll('.project-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    const img = this.querySelector('img');
+                    if (img) img.style.transform = 'scale(1.1)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    const img = this.querySelector('img');
+                    if (img) img.style.transform = 'scale(1)';
+                });
+            });
+            
+            console.log('✅ Hover effects initialized');
+        }
+
+        function initializeMouseInteractions() {
+            const heroSection = document.getElementById('interactive-hero');
+            if (!heroSection) return;
+            
+            heroSection.addEventListener('mousemove', (e) => {
+                const { clientX, clientY } = e;
+                const { left, top, width, height } = heroSection.getBoundingClientRect();
+                
+                const x = ((clientX - left) / width) * 100;
+                const y = ((clientY - top) / height) * 100;
+                
+                document.documentElement.style.setProperty('--mouse-x', `${x}%`);
+                document.documentElement.style.setProperty('--mouse-y', `${y}%`);
+                
+                const radialGradient = document.querySelector('.interactive-radial-gradient');
+                if (radialGradient) {
+                    radialGradient.style.background = `
+                        radial-gradient(circle at ${x}% ${y}%, 
+                        rgba(212, 175, 55, 0.3) 0%, 
+                        transparent 70%)
+                    `;
+                }
+            });
+            
+            console.log('✅ Mouse interactions initialized');
+        }
+
+        function initializeMobileMenu() {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const closeBtn = document.getElementById('close-menu');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.remove('hidden');
+                    setTimeout(() => {
+                        mobileMenu.style.opacity = '1';
+                    }, 10);
+                });
+                
+                closeBtn.addEventListener('click', () => {
+                    mobileMenu.style.opacity = '0';
+                    setTimeout(() => {
+                        mobileMenu.classList.add('hidden');
+                    }, 300);
+                });
+                
+                mobileMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.style.opacity = '0';
+                        setTimeout(() => {
+                            mobileMenu.classList.add('hidden');
+                        }, 300);
+                    });
+                });
+            }
+            
+            console.log('✅ Mobile menu initialized');
+        }
+
+        function initializeContactForm() {
+            const form = document.getElementById('contact-form');
+            if (!form) return;
+            
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                const submitBtn = form.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                
+                submitBtn.innerHTML = 'Sending... <i data-feather="loader" class="ml-2 w-4 h-4 inline animate-spin"></i>';
+                submitBtn.disabled = true;
+                
+                try {
+                    const formData = new FormData(form);
+                    
+                    const response = await fetch('/contact/', {
+                        method: 'POST',
+                        body: formData,
+                        headers: {
+                            'X-Requested-With': 'XMLHttpRequest'
+                        }
+                    });
+                    
+                    const result = await response.json();
+                    
+                    if (result.success) {
+                        showNotification('Message sent successfully! I\'ll get back to you soon.', 'success');
+                        form.reset();
+                    } else {
+                        throw new Error(result.error || 'Failed to send message');
+                    }
+                } catch (error) {
+                    showNotification('Error sending message. Please try again or email me directly.', 'error');
+                    console.error('Contact form error:', error);
+                } finally {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    feather.replace();
+                }
+            });
+            
+            console.log('✅ Contact form initialized');
+        }
+
+        function showNotification(message, type) {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-4 right-4 p-4 rounded-lg z-50 transform transition-all duration-300 ${
+                type === 'success' ? 'bg-green-600' : 'bg-red-600'
+            } text-white notification`;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.opacity = '0';
+                setTimeout(() => {
+                    notification.remove();
+                }, 300);
+            }, 5000);
+        }
+
+        function initializeProjectFilter() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+            
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const filter = this.dataset.filter;
+                    
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    projectCards.forEach(card => {
+                        if (filter === 'all' || card.dataset.category === filter) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, 10);
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            console.log('✅ Project filter initialized');
+        }
+
+        function animateCounters() {
+            const counters = document.querySelectorAll('[data-count]');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.dataset.count);
+                const duration = 2000;
+                const step = target / (duration / 16);
+                let current = 0;
+                
+                const updateCounter = () => {
+                    current += step;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                };
+                
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            updateCounter();
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                });
+                
+                observer.observe(counter);
+            });
+            
+            console.log('✅ Counter animation initialized');
+        }
+
+        function initializeSkillBars() {
+            const skillBars = document.querySelectorAll('.skill-bar');
+            
+            skillBars.forEach(bar => {
+                const width = bar.dataset.width;
+                bar.style.width = '0%';
+                
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            setTimeout(() => {
+                                bar.style.transition = 'width 2s ease-in-out';
+                                bar.style.width = width;
+                            }, 500);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                });
+                
+                observer.observe(bar);
+            });
+            
+            console.log('✅ Skill bars initialized');
+        }
+
+        function initializeTechIcons() {
+            const techIcons = document.querySelectorAll('[class*="tech-float-"]');
+            
+            techIcons.forEach(icon => {
+                icon.addEventListener('mouseenter', function() {
+                    this.style.animationPlayState = 'paused';
+                    this.style.transform = 'scale(1.5)';
+                    this.style.filter = 'drop-shadow(0 0 30px currentColor)';
+                    this.style.zIndex = '10';
+                });
+                
+                icon.addEventListener('mouseleave', function() {
+                    this.style.animationPlayState = 'running';
+                    this.style.transform = '';
+                    this.style.filter = '';
+                    this.style.zIndex = '';
+                });
+                
+                icon.addEventListener('click', function() {
+                    const iconType = this.querySelector('svg').getAttribute('class').includes('orange') ? 'HTML' :
+                                   this.querySelector('svg').getAttribute('class').includes('blue') ? 'CSS' :
+                                   this.querySelector('svg').getAttribute('class').includes('yellow') ? 'Python' :
+                                   this.querySelector('svg').getAttribute('class').includes('green') ? 'Django' :
+                                   'Technology';
+                    
+                    showNotification(`${iconType} - One of my core skills!`, 'info');
+                });
+            });
+            
+            console.log('✅ Tech icons initialized');
+        }
+
+        function hideLoadingScreen() {
+            const loadingScreen = document.getElementById('loading-screen');
+            if (loadingScreen) {
+                setTimeout(() => {
+                    loadingScreen.style.opacity = '0';
+                    setTimeout(() => {
+                        loadingScreen.remove();
+                    }, 500);
+                }, 1000);
+            }
+            
+            console.log('✅ Loading screen initialized');
+        }
+
+        function initializeErrorHandling() {
+            window.addEventListener('error', (e) => {
+                console.error('Portfolio Error:', e.error);
+            });
+            
+            console.log('✅ Error handling initialized');
+        }
+
+        function showLuxuryConsoleMessage() {
+            const styles = [
+                'font-size: 18px',
+                'font-weight: bold', 
+                'background: linear-gradient(90deg, #000000, #D4AF37, #000000)',
+                'color: white',
+                'padding: 15px 30px',
+                'border: 2px solid #D4AF37',
+                'border-radius: 8px'
+            ].join(';');
+            
+            console.log('%c🌟 MAZIAR RAOUFI - LUXURY PORTFOLIO 🌟', styles);
+            console.log('%c💎 All animations and effects are now active!', 'color: #D4AF37; font-size: 14px;');
+        }
+
+        // Make functions globally available for debugging
+        window.portfolio = {
+            reinitialize: initializePortfolio,
+            testAnimations: function() {
+                document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                    el.classList.add('animated');
+                });
+            },
+            setLanguage: setLanguage
+        };
+    </script>
+    
+</body>
+</html>

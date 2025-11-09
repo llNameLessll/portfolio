@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environment
+venv/
+env/
+
+# Django
+db.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.mo
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Static files (optional if you build them dynamically)
+staticfiles/
